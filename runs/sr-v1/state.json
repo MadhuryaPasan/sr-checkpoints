@@ -89,6 +89,50 @@
       },
       "gpu": "Tesla T4",
       "asset_id": 802126933
+    },
+    {
+      "name": "ckpt-00002733-f07ee6.pt",
+      "sha256": "880a958862d403a214ebe48871d0588a0718e0912a8aea3262abd8ba6d1c78ba",
+      "bytes": 271095141,
+      "saved": "2026-11-27T21:50:17.551065+00:00",
+      "reason": "periodic",
+      "step": 2733,
+      "chunk_step": 33,
+      "images_used": 1728,
+      "chunks_done": 27,
+      "stage": "l1",
+      "dataset_position": {
+        "stockimages": {
+          "file": 0,
+          "rg": 3,
+          "row": 49,
+          "epoch": 0
+        },
+        "soa": {
+          "file": 0,
+          "rg": 0,
+          "row": 605,
+          "epoch": 0
+        },
+        "megalith": {
+          "file": 0,
+          "rg": 0,
+          "row": 370,
+          "epoch": 0
+        },
+        "commoncatalog": {
+          "file": 0,
+          "rg": 7,
+          "row": 30,
+          "epoch": 0
+        },
+        "nga": {
+          "row": 352,
+          "epoch": 0
+        }
+      },
+      "gpu": "Tesla T4",
+      "asset_id": 802184530
     }
   ],
   "history": [
@@ -115,11 +159,35 @@
           "damaged_bicubic": 21.99
         }
       }
+    },
+    {
+      "step": 2000,
+      "time": "2026-11-27T21:40:01+00:00",
+      "psnr": {
+        "2x": {
+          "clean": 33.22,
+          "clean_bicubic": 31.47,
+          "damaged": 27.9,
+          "damaged_bicubic": 25.82
+        },
+        "4x": {
+          "clean": 28.19,
+          "clean_bicubic": 26.81,
+          "damaged": 26.24,
+          "damaged_bicubic": 24.3
+        },
+        "8x": {
+          "clean": 24.53,
+          "clean_bicubic": 23.71,
+          "damaged": 22.81,
+          "damaged_bicubic": 21.99
+        }
+      }
     }
   ],
   "validation_asset": 802067541,
-  "updated": "2026-11-27T21:30:36+00:00",
-  "latest": "ckpt-00001301-c3c237.pt",
+  "updated": "2026-11-27T21:50:39+00:00",
+  "latest": "ckpt-00002733-f07ee6.pt",
   "config": {
     "GITHUB_REPO": "MadhuryaPasan/sr-checkpoints",
     "RUN_NAME": "sr-v1",
