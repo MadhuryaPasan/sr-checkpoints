@@ -1,0 +1,167 @@
+{
+  "run": "sr-v1",
+  "created": "2026-11-27T21:08:46+00:00",
+  "checkpoints": [
+    {
+      "name": "ckpt-00000000-0fb011.pt",
+      "sha256": "81980344563e4a8aa6e5db56d8596da1035e55cc6bf6a2dd8e58d8b7119156bb",
+      "bytes": 136106093,
+      "saved": "2026-11-27T21:09:39.761794+00:00",
+      "reason": "initial",
+      "step": 0,
+      "chunk_step": 0,
+      "images_used": 0,
+      "chunks_done": 0,
+      "stage": "l1",
+      "dataset_position": {
+        "stockimages": {
+          "file": 0,
+          "rg": 0,
+          "row": 2,
+          "epoch": 0
+        },
+        "soa": {
+          "file": 0,
+          "rg": 0,
+          "row": 8,
+          "epoch": 0
+        },
+        "megalith": {
+          "file": 0,
+          "rg": 0,
+          "row": 2,
+          "epoch": 0
+        },
+        "commoncatalog": {
+          "file": 0,
+          "rg": 0,
+          "row": 1,
+          "epoch": 0
+        },
+        "nga": {
+          "row": 1,
+          "epoch": 0
+        }
+      },
+      "gpu": "Tesla T4",
+      "asset_id": 802067676
+    }
+  ],
+  "history": [],
+  "validation_asset": 802067541,
+  "updated": "2026-11-27T21:09:51+00:00",
+  "latest": "ckpt-00000000-0fb011.pt",
+  "config": {
+    "GITHUB_REPO": "MadhuryaPasan/sr-checkpoints",
+    "RUN_NAME": "sr-v1",
+    "SCALES": [
+      2,
+      4,
+      8
+    ],
+    "LR_SIZE": {
+      "1": 128,
+      "2": 64,
+      "4": 64,
+      "8": 64,
+      "16": 48
+    },
+    "BATCH": {
+      "1": 8,
+      "2": 12,
+      "4": 8,
+      "8": 3,
+      "16": 1
+    },
+    "SCALE_START": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 3000,
+      "16": 15000
+    },
+    "SCALE_WEIGHT": {
+      "1": 0.5,
+      "2": 1.0,
+      "4": 1.5,
+      "8": 1.0,
+      "16": 0.5
+    },
+    "NUM_FEAT": 64,
+    "NUM_BLOCKS": 23,
+    "USE_PRETRAINED": true,
+    "TOTAL_STEPS": 100000,
+    "GAN_START": 40000,
+    "LR_HEADS": 0.0001,
+    "LR_BACKBONE": 5e-05,
+    "LR_DISC": 0.0001,
+    "WARMUP_STEPS": 500,
+    "W_L1": 1.0,
+    "W_PERCEPTUAL": 1.0,
+    "W_GAN": 0.1,
+    "EMA_DECAY": 0.999,
+    "CHUNK_IMAGES": 64,
+    "STEPS_PER_CHUNK": 100,
+    "DOWNLOAD_THREADS": 8,
+    "MAX_SIDE": 2048,
+    "CC_COMMERCIAL_ONLY": true,
+    "MAX_KAGGLE_FILE_GB": 8,
+    "SOURCES": {
+      "pd12m": false,
+      "kaggle_cc0": false,
+      "stockimages": true,
+      "soa": true,
+      "megalith": true,
+      "commoncatalog": true,
+      "nga": true
+    },
+    "CLEAN_PROB": 0.08,
+    "LEVEL_MIX": {
+      "1": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "2": [
+        0.35,
+        0.45,
+        0.2
+      ],
+      "4": [
+        0.3,
+        0.45,
+        0.25
+      ],
+      "8": [
+        0.55,
+        0.35,
+        0.1
+      ],
+      "16": [
+        0.7,
+        0.25,
+        0.05
+      ]
+    },
+    "EXTRA": {
+      "chromatic": 0.05,
+      "oversharpen": 0.1,
+      "pixelate": 0.04,
+      "banding": 0.05,
+      "salt_pepper": 0.03,
+      "speckle": 0.05,
+      "scratches": 0.0,
+      "color_shift": 0.0
+    },
+    "SAVE_EVERY_MIN": 20,
+    "KEEP_CHECKPOINTS": 3,
+    "SAVE_TO_DRIVE": true,
+    "DRIVE_FOLDER": "SR_checkpoints",
+    "KEEP_FINAL_MODELS": 2,
+    "VAL_EVERY": 1000,
+    "VAL_IMAGES": 8,
+    "MAX_SESSION_HOURS": 11.0,
+    "SEED": 1234,
+    "WORK_DIR": "/content/sr_work"
+  }
+}
