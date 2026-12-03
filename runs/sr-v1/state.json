@@ -3,50 +3,6 @@
   "created": "2026-11-27T21:08:46+00:00",
   "checkpoints": [
     {
-      "name": "ckpt-00086174-cfbcb4.pt",
-      "sha256": "25adea7e446ae54a90f43b85646d310ffe8cfd9ef69b692ff67a46cae4b5b3b3",
-      "bytes": 324926293,
-      "saved": "2026-12-03T14:55:56.728780+00:00",
-      "reason": "periodic",
-      "step": 86174,
-      "chunk_step": 74,
-      "images_used": 55104,
-      "chunks_done": 861,
-      "stage": "gan",
-      "dataset_position": {
-        "stockimages": {
-          "file": 1,
-          "rg": 11,
-          "row": 41,
-          "epoch": 2
-        },
-        "soa": {
-          "file": 0,
-          "rg": 0,
-          "row": 19814,
-          "epoch": 0
-        },
-        "megalith": {
-          "file": 0,
-          "rg": 0,
-          "row": 11691,
-          "epoch": 0
-        },
-        "commoncatalog": {
-          "file": 4,
-          "rg": 1,
-          "row": 28,
-          "epoch": 0
-        },
-        "nga": {
-          "row": 11174,
-          "epoch": 0
-        }
-      },
-      "gpu": "Tesla T4",
-      "asset_id": 827656749
-    },
-    {
       "name": "ckpt-00086862-4caebd.pt",
       "sha256": "3e23df2cf286cf62183125854e59d2bd5dcc10df09da4dda266aed92a7aa28c7",
       "bytes": 324926293,
@@ -133,6 +89,50 @@
       },
       "gpu": "Tesla T4",
       "asset_id": 827813871
+    },
+    {
+      "name": "ckpt-00088212-691dbd.pt",
+      "sha256": "a05eb4750d4e47d181474dacc7ea9a3fa9af5f4259e645c3f02e62e19acc536b",
+      "bytes": 324926357,
+      "saved": "2026-12-03T15:56:30.715929+00:00",
+      "reason": "periodic",
+      "step": 88212,
+      "chunk_step": 12,
+      "images_used": 56448,
+      "chunks_done": 882,
+      "stage": "gan",
+      "dataset_position": {
+        "stockimages": {
+          "file": 1,
+          "rg": 14,
+          "row": 11,
+          "epoch": 2
+        },
+        "soa": {
+          "file": 0,
+          "rg": 0,
+          "row": 20320,
+          "epoch": 0
+        },
+        "megalith": {
+          "file": 0,
+          "rg": 0,
+          "row": 11979,
+          "epoch": 0
+        },
+        "commoncatalog": {
+          "file": 4,
+          "rg": 9,
+          "row": 9,
+          "epoch": 0
+        },
+        "nga": {
+          "row": 11447,
+          "epoch": 0
+        }
+      },
+      "gpu": "Tesla T4",
+      "asset_id": 827890240
     }
   ],
   "history": [
@@ -2223,11 +2223,35 @@
           "damaged_bicubic": 21.99
         }
       }
+    },
+    {
+      "step": 88000,
+      "time": "2026-12-03T15:49:57+00:00",
+      "psnr": {
+        "2x": {
+          "clean": 33.36,
+          "clean_bicubic": 31.47,
+          "damaged": 27.71,
+          "damaged_bicubic": 25.82
+        },
+        "4x": {
+          "clean": 27.84,
+          "clean_bicubic": 26.81,
+          "damaged": 25.38,
+          "damaged_bicubic": 24.3
+        },
+        "8x": {
+          "clean": 24.45,
+          "clean_bicubic": 23.71,
+          "damaged": 22.71,
+          "damaged_bicubic": 21.99
+        }
+      }
     }
   ],
   "validation_asset": 802067541,
-  "updated": "2026-12-03T15:36:33+00:00",
-  "latest": "ckpt-00087540-a3a106.pt",
+  "updated": "2026-12-03T15:56:47+00:00",
+  "latest": "ckpt-00088212-691dbd.pt",
   "config": {
     "GITHUB_REPO": "MadhuryaPasan/sr-checkpoints",
     "RUN_NAME": "sr-v1",
